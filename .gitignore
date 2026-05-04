@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE / AI tools
+.vscode/
+.idea/
+*.swp
+*.swo
+.andoo/
+.codebuddy/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project
+wechat_viewer_config.json
+*.log
