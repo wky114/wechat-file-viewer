@@ -75,8 +75,8 @@
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/wky114/media_duplicate_cleaner.git
-cd media_duplicate_cleaner
+git clone https://github.com/wky114/wechat-file-viewer.git
+cd wechat-file-viewer
 ```
 
 ### 2. 安装依赖
